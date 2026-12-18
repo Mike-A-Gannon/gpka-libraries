@@ -155,6 +155,7 @@
     "secnavinst",
     "secnavm",
     "opnavinst",
+    "opnavm",
     "navy-inst",
     "alnav",
     "navadmin"
