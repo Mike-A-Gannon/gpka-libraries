@@ -14,7 +14,7 @@ This is not an official source of law or policy. The documents are public works 
 
 ## State (18 December 2026)
 
-The catalog names 12 libraries, and 11 of them have a manifest.
+The catalog names 11 libraries, and each has a manifest.
 
 | Library | Documents | Files | MB | Where the tool gets it |
 |---|---:|---:|---:|---|
@@ -30,4 +30,4 @@ The catalog names 12 libraries, and 11 of them have a manifest.
 | cfr (Code of Federal Regulations) | | 49 | 774.4 | the eCFR and GovInfo |
 | constitution | | 0 | | the GPO House Manual files |
 
-The Finance Policy Manual is not published until its owner decides. Each manifest was written after the release screen: a document with a classification or dissemination marking, one not screened, and one a person must look at first are not listed. `python -m gpka library check --into <this folder>` checks the catalog and every manifest.
+The Marine Corps Finance Policy Manual is limited distribution and is never published here, nor is the PRIUM. Each manifest was written after the release screen: a document with a classification or dissemination marking, one not screened, and one a person must look at first are not listed. `python -m gpka library check --into <this folder>` checks the catalog and every manifest.
