@@ -1,0 +1,275 @@
+{
+ "$comment": "The libraries a person can install, and where each comes from (the library packs plan). One entry per library. A manifest lists every document of a library with its checksum; `python -m gpka library manifest` writes it from the register after the release screen, and `python -m gpka library check` checks this file and the manifests. No document and no database is kept here. See docs/26-libraries.md.",
+ "catalog_version": "2026.12.17",
+ "publisher": "GPKA",
+ "pack_limit_mb": 500,
+ "never": {
+  "families": [
+   "prium"
+  ],
+  "why": "Held on this computer only by the owner's rule (registry/scope.json), and so are the documents the marking screen holds: no manifest lists them and no pack carries them."
+ },
+ "libraries": [
+  {
+   "id": "usc",
+   "title": "United States Code",
+   "kind": "law",
+   "folder": "USCode_xml",
+   "files": "usc*.xml",
+   "source": {
+    "kind": "release-points",
+    "adapter": "olrc",
+    "url": "https://uscode.house.gov/download/download.shtml"
+   },
+   "mirror": null,
+   "manifest": "libraries/usc/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "cfr",
+   "title": "Code of Federal Regulations",
+   "kind": "law",
+   "folder": "eCFR_xml",
+   "files": "*.xml",
+   "source": {
+    "kind": "api",
+    "adapter": "ecfr",
+    "url": "https://www.ecfr.gov/api/versioner/v1/"
+   },
+   "mirror": null,
+   "manifest": "libraries/cfr/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "constitution",
+   "title": "Constitution of the United States",
+   "kind": "law",
+   "folder": "Constitution_xml",
+   "files": "*.xml",
+   "source": {
+    "kind": "github-file",
+    "adapter": "house-manual",
+    "url": "https://github.com/usgpo/house-manual"
+   },
+   "mirror": null,
+   "manifest": "libraries/constitution/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "dod-issuances",
+   "title": "DoD Directives, Instructions, Manuals and Directive-type Memorandums",
+   "kind": "issuances",
+   "families": [
+    "dodd",
+    "dodi",
+    "dodm",
+    "dtm",
+    "dodpub"
+   ],
+   "source": {
+    "kind": "listing",
+    "adapter": "dod-directives",
+    "url": "https://www.esd.whs.mil/Directives/issuances/"
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/dod-issuances/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "dodfmr",
+   "title": "DoD Financial Management Regulation (DoD 7000.14-R)",
+   "kind": "issuances",
+   "families": [
+    "dodfmr"
+   ],
+   "source": {
+    "kind": "listing",
+    "adapter": "dod-fmr",
+    "url": "https://comptroller.defense.gov/FMR/FMRVolumes"
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/dodfmr/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "cjcs",
+   "title": "CJCS Instructions, Manuals, Notices and Guides",
+   "kind": "issuances",
+   "families": [
+    "cjcsi",
+    "cjcsm",
+    "cjcsn",
+    "cjcsg"
+   ],
+   "source": {
+    "kind": "listing",
+    "adapter": "jcs-library",
+    "url": "https://www.jcs.mil/Library/"
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/cjcs/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "navy",
+   "title": "Department of the Navy instructions and manuals",
+   "kind": "issuances",
+   "families": [
+    "secnavinst",
+    "secnavm",
+    "opnavinst",
+    "navy-inst",
+    "alnav",
+    "navadmin"
+   ],
+   "source": {
+    "kind": "listing",
+    "adapter": "doni",
+    "url": "https://www.secnav.navy.mil/doni/"
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/navy/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "mco-1",
+   "title": "Marine Corps Orders, subjects 1000 to 4999",
+   "kind": "issuances",
+   "families": [
+    "mco"
+   ],
+   "numbers": {
+    "from": 0,
+    "below": 5000
+   },
+   "source": {
+    "kind": "listing",
+    "adapter": "mcpel",
+    "url": "https://www.marines.mil/News/Publications/MCPEL/"
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/mco-1/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "mco-2",
+   "title": "Marine Corps Orders, subjects 5000 and above",
+   "kind": "issuances",
+   "families": [
+    "mco"
+   ],
+   "numbers": {
+    "from": 5000,
+    "below": 100000
+   },
+   "source": {
+    "kind": "listing",
+    "adapter": "mcpel",
+    "url": "https://www.marines.mil/News/Publications/MCPEL/"
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/mco-2/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "usmc-messages",
+   "title": "Marine Corps bulletins, MARADMINs, ALMARs and NAVMC publications",
+   "kind": "issuances",
+   "families": [
+    "mcbul",
+    "maradmin",
+    "almar",
+    "navmc"
+   ],
+   "source": {
+    "kind": "listing",
+    "adapter": "mcpel",
+    "url": "https://www.marines.mil/News/Messages/"
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/usmc-messages/manifest.csv",
+   "publish": true,
+   "default": true
+  },
+  {
+   "id": "marforeuraf",
+   "title": "Marine Forces Europe and Africa orders and bulletins",
+   "kind": "issuances",
+   "families": [
+    "marforeurafo",
+    "marforeurafbul",
+    "marforeurafgo"
+   ],
+   "source": {
+    "kind": "none",
+    "adapter": "",
+    "url": ""
+   },
+   "mirror": {
+    "kind": "github-release",
+    "tag": "",
+    "assets": []
+   },
+   "manifest": "libraries/marforeuraf/manifest.csv",
+   "publish": true,
+   "default": true,
+   "note": "No public listing exists: the library comes as a GPKA pack only, with the text character recognition read from the scanned orders."
+  },
+  {
+   "id": "usmc-fpm",
+   "title": "Marine Corps Finance Policy Manual",
+   "kind": "issuances",
+   "families": [
+    "usmc-fpm"
+   ],
+   "source": {
+    "kind": "none",
+    "adapter": "",
+    "url": ""
+   },
+   "mirror": null,
+   "manifest": null,
+   "publish": false,
+   "default": false,
+   "note": "Volumes 1 to 4 print \"DoD Community Only\". Not published, and no manifest written, until the owner decides."
+  }
+ ],
+ "other_catalogs": []
+}

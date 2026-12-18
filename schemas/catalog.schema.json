@@ -1,0 +1,74 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://example.org/gpka/schemas/libraries/catalog.schema.json",
+ "title": "GPKA catalog of libraries",
+ "description": "The libraries a person can install, where each comes from, and the manifest that lists its documents (libraries/catalog.json). Another organization can publish a catalog of the same form.",
+ "type": "object",
+ "required": ["catalog_version", "publisher", "pack_limit_mb", "libraries"],
+ "additionalProperties": false,
+ "properties": {
+  "$comment": {"type": "string"},
+  "catalog_version": {"type": "string", "pattern": "^[0-9]{4}\\.[0-9]{2}\\.[0-9]{2}$", "description": "The date of the newest change, YYYY.MM.DD."},
+  "publisher": {"type": "string", "minLength": 1},
+  "pack_limit_mb": {"type": "integer", "minimum": 1, "maximum": 2000, "description": "The largest pack a library may need; GitHub takes files up to 2 GiB."},
+  "never": {
+   "type": "object",
+   "required": ["families", "why"],
+   "additionalProperties": false,
+   "properties": {"families": {"type": "array", "items": {"type": "string"}}, "why": {"type": "string"}}
+  },
+  "libraries": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/library"}},
+  "other_catalogs": {"type": "array", "items": {"type": "object", "required": ["publisher", "url"], "properties": {"publisher": {"type": "string"}, "url": {"type": "string", "pattern": "^https://"}}}}
+ },
+ "$defs": {
+  "source": {
+   "type": "object",
+   "required": ["kind", "adapter", "url"],
+   "additionalProperties": false,
+   "properties": {
+    "kind": {"enum": ["release-points", "api", "github-file", "listing", "none"]},
+    "adapter": {"type": "string"},
+    "url": {"type": "string", "pattern": "^(https://.*)?$"}
+   }
+  },
+  "mirror": {
+   "oneOf": [
+    {"type": "null"},
+    {"type": "object", "required": ["kind", "tag", "assets"], "additionalProperties": false,
+     "properties": {"kind": {"const": "github-release"}, "tag": {"type": "string"}, "assets": {"type": "array", "items": {"type": "string"}}}}
+   ]
+  },
+  "library": {
+   "type": "object",
+   "required": ["id", "title", "kind", "source", "mirror", "manifest", "publish", "default"],
+   "additionalProperties": false,
+   "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,39}$"},
+    "title": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["law", "issuances"]},
+    "families": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "numbers": {"type": "object", "required": ["from", "below"], "additionalProperties": false,
+                "properties": {"from": {"type": "integer", "minimum": 0}, "below": {"type": "integer", "minimum": 1}},
+                "description": "Only the documents whose number begins with an integer in [from, below): a family split into two packs."},
+    "folder": {"type": "string", "description": "For law: the folder of the library that holds the files."},
+    "files": {"type": "string", "description": "For law: the pattern of the file names in that folder."},
+    "source": {"$ref": "#/$defs/source"},
+    "mirror": {"$ref": "#/$defs/mirror"},
+    "manifest": {"type": ["string", "null"], "pattern": "^libraries/[a-z0-9-]+/manifest\\.csv$"},
+    "publish": {"type": "boolean"},
+    "default": {"type": "boolean"},
+    "depends_on": {"type": "array", "items": {"type": "string"}},
+    "version": {"type": "string"},
+    "documents": {"type": "integer", "minimum": 0},
+    "size_mb": {"type": "number", "minimum": 0},
+    "note": {"type": "string"}
+   },
+   "allOf": [
+    {"if": {"properties": {"kind": {"const": "issuances"}}}, "then": {"required": ["families"]}},
+    {"if": {"properties": {"kind": {"const": "law"}}}, "then": {"required": ["folder", "files"]}},
+    {"if": {"properties": {"publish": {"const": false}}}, "then": {"properties": {"manifest": {"type": "null"}}}},
+    {"if": {"properties": {"publish": {"const": true}}}, "then": {"properties": {"manifest": {"type": "string"}}}}
+   ]
+  }
+ }
+}
