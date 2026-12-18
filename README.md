@@ -2,7 +2,7 @@
 
 This repository is where the GPKA tool finds the libraries a person can install: the catalog, one manifest for each library, and the packs on its Releases. It holds no program code and no database.
 
-- `catalog.json` names each library, where the tool gets it, and its manifest.
+- `libraries/catalog.json` names each library, where the tool gets it, and its manifest.
 - `libraries/<id>/manifest.csv` lists every document of a library, with the checksum of each file.
 - Each Release `library-<id>-<version>` carries the pack of a library: one zip of its files, under 2 GiB.
 
