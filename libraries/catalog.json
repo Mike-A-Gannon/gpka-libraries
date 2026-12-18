@@ -19,7 +19,7 @@
    "source": {
     "kind": "release-points",
     "adapter": "olrc",
-    "url": "https://uscode.house.gov/download/download.shtml"
+    "url": "https://uscode.house.gov/download.html"
    },
    "mirror": null,
    "manifest": "libraries/usc/manifest.csv",
