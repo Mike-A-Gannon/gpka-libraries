@@ -85,8 +85,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-dod-issuances-2026.12.17.zip",
+     "gpka-library-dod-issuances-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/dod-issuances/manifest.csv",
    "publish": true,
@@ -109,8 +112,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-dodfmr-2026.12.17.zip",
+     "gpka-library-dodfmr-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/dodfmr/manifest.csv",
    "publish": true,
@@ -136,8 +142,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-cjcs-2026.12.17.zip",
+     "gpka-library-cjcs-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/cjcs/manifest.csv",
    "publish": true,
@@ -165,8 +174,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-navy-2026.12.17.zip",
+     "gpka-library-navy-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/navy/manifest.csv",
    "publish": true,
@@ -193,8 +205,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-mco-1-2026.12.17.zip",
+     "gpka-library-mco-1-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/mco-1/manifest.csv",
    "publish": true,
@@ -221,8 +236,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-mco-2-2026.12.17.zip",
+     "gpka-library-mco-2-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/mco-2/manifest.csv",
    "publish": true,
@@ -248,8 +266,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-usmc-messages-2026.12.17.zip",
+     "gpka-library-usmc-messages-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/usmc-messages/manifest.csv",
    "publish": true,
@@ -274,8 +295,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-marforeuraf-2026.12.17.zip",
+     "gpka-library-marforeuraf-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/marforeuraf/manifest.csv",
    "publish": true,
