@@ -24,7 +24,10 @@
    "mirror": null,
    "manifest": "libraries/usc/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 58,
+   "size_mb": 665.6
   },
   {
    "id": "cfr",
@@ -40,7 +43,10 @@
    "mirror": null,
    "manifest": "libraries/cfr/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 49,
+   "size_mb": 774.4
   },
   {
    "id": "constitution",
@@ -56,7 +62,10 @@
    "mirror": null,
    "manifest": "libraries/constitution/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 0,
+   "size_mb": 0.0
   },
   {
    "id": "dod-issuances",
@@ -81,7 +90,10 @@
    },
    "manifest": "libraries/dod-issuances/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 1117,
+   "size_mb": 335.1
   },
   {
    "id": "dodfmr",
@@ -102,7 +114,10 @@
    },
    "manifest": "libraries/dodfmr/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 331,
+   "size_mb": 135.8
   },
   {
    "id": "cjcs",
@@ -126,7 +141,10 @@
    },
    "manifest": "libraries/cjcs/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 154,
+   "size_mb": 138.4
   },
   {
    "id": "navy",
@@ -152,7 +170,10 @@
    },
    "manifest": "libraries/navy/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 122,
+   "size_mb": 34.2
   },
   {
    "id": "mco-1",
@@ -177,7 +198,10 @@
    },
    "manifest": "libraries/mco-1/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 270,
+   "size_mb": 368.4
   },
   {
    "id": "mco-2",
@@ -202,7 +226,10 @@
    },
    "manifest": "libraries/mco-2/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 186,
+   "size_mb": 191.7
   },
   {
    "id": "usmc-messages",
@@ -226,7 +253,10 @@
    },
    "manifest": "libraries/usmc-messages/manifest.csv",
    "publish": true,
-   "default": true
+   "default": true,
+   "version": "2026.12.17",
+   "documents": 19,
+   "size_mb": 8.7
   },
   {
    "id": "marforeuraf",
@@ -250,7 +280,10 @@
    "manifest": "libraries/marforeuraf/manifest.csv",
    "publish": true,
    "default": true,
-   "note": "No public listing exists: the library comes as a GPKA pack only, with the text character recognition read from the scanned orders."
+   "note": "No public listing exists: the library comes as a GPKA pack only, with the text character recognition read from the scanned orders.",
+   "version": "2026.12.17",
+   "documents": 65,
+   "size_mb": 43.0
   },
   {
    "id": "usmc-fpm",

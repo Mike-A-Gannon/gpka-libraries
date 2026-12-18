@@ -14,4 +14,20 @@ This is not an official source of law or policy. The documents are public works 
 
 ## State (18 December 2026)
 
-The catalog names 12 libraries. The three of the law come from their publishers. Eight libraries of issuances wait for their manifests and packs. The Finance Policy Manual is not published until its owner decides. The catalog's schema is `schemas/catalog.schema.json`; `python -m gpka library check --into <this folder>` checks the catalog and every manifest.
+The catalog names 12 libraries, and 11 of them have a manifest.
+
+| Library | Documents | Files | MB | Where the tool gets it |
+|---|---:|---:|---:|---|
+| dod-issuances (DoD Directives and Instructions) | 1,117 | 1,117 | 335.1 | the Directives Division; a pack here as fallback (to come) |
+| dodfmr (DoD Financial Management Regulation) | 331 | 331 | 135.8 | the FMR site; a pack here as fallback (to come) |
+| cjcs (Joint Staff instructions, manuals, notices, guides) | 154 | 155 | 138.4 | the CJCS Directives Library; a pack here as fallback (to come) |
+| navy (SECNAV instructions and manuals) | 122 | 122 | 34.2 | the Department of the Navy Issuances site; a pack here as fallback (to come) |
+| mco-1 (Marine Corps orders below 5000) | 270 | 274 | 368.4 | MCPEL; a pack here (to come) |
+| mco-2 (Marine Corps orders from 5000) | 186 | 188 | 191.7 | MCPEL; a pack here (to come) |
+| usmc-messages (Marine Corps bulletins) | 19 | 20 | 8.7 | MCPEL; a pack here (to come) |
+| marforeuraf (MARFOREURAF orders and bulletins) | 65 | 65 | 43.0 | only a pack here (to come): no public listing exists |
+| usc (U.S. Code) | | 58 | 665.6 | the Office of the Law Revision Counsel |
+| cfr (Code of Federal Regulations) | | 49 | 774.4 | the eCFR and GovInfo |
+| constitution | | 0 | | the GPO House Manual files |
+
+The Finance Policy Manual is not published until its owner decides. Each manifest was written after the release screen: a document with a classification or dissemination marking, one not screened, and one a person must look at first are not listed. `python -m gpka library check --into <this folder>` checks the catalog and every manifest.
