@@ -12,9 +12,9 @@ Never here: a document held by its marking or by its owner's decision, and a dat
 
 This is not an official source of law or policy. The documents are public works of the United States Government, as their publishers printed them.
 
-## State (18 December 2026)
+## State (22 December 2026)
 
-The catalog names 12 libraries, and 11 of them have a manifest.
+The catalog names 11 libraries, and each has a manifest.
 
 | Library | Documents | Files | MB | Where the tool gets it |
 |---|---:|---:|---:|---|
@@ -30,6 +30,6 @@ The catalog names 12 libraries, and 11 of them have a manifest.
 | cfr (Code of Federal Regulations) | | 49 | 774.4 | the eCFR |
 | constitution | | 0 | | the GPO House Manual files |
 
-The packs are on the Release [packs-2026.12.17](https://github.com/Mike-A-Gannon/gpka-libraries/releases/tag/packs-2026.12.17): every file in a pack is one its manifest lists, by checksum, and nothing else. Install one with `python -m gpka library add <id> --from gpka-library-<id>-2026.12.17.zip`.
+The packs are on the Release [packs-2026.12.17](https://github.com/Mike-A-Gannon/gpka-libraries/releases/tag/packs-2026.12.17): every file in a pack is one its manifest lists, by checksum, and nothing else. Install one with `python -m gpka library add <id>` (the tool downloads the pack and checks it), or from a pack you downloaded with `python -m gpka library add <id> --from gpka-library-<id>-2026.12.17.zip`.
 
-The Finance Policy Manual is not published until its owner decides. Each manifest was written after the release screen: a document with a classification or dissemination marking, one not screened, and one a person must look at first are not listed. `python -m gpka library check --into <this folder>` checks the catalog and every manifest.
+The Marine Corps Finance Policy Manual is limited distribution and is never published here, nor is the PRIUM. Each manifest was written after the release screen: a document with a classification or dissemination marking, one not screened, and one a person must look at first are not listed. `python -m gpka library check --into <this folder>` checks the catalog and every manifest.

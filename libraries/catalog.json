@@ -6,9 +6,10 @@
  "pack_limit_mb": 500,
  "never": {
   "families": [
-   "prium"
+   "prium",
+   "usmc-fpm"
   ],
-  "why": "Held on this computer only by the owner's rule (registry/scope.json), and so are the documents the marking screen holds: no manifest lists them and no pack carries them."
+  "why": "Held on this computer only by the owner's rule (registry/scope.json): the PRIUM, and the Marine Corps Finance Policy Manual, which is limited distribution (volumes 1 to 4 print \"DoD Community Only\"). So are the documents the marking screen holds: no manifest lists them and no pack carries them."
  },
  "libraries": [
   {
@@ -164,6 +165,7 @@
     "secnavinst",
     "secnavm",
     "opnavinst",
+    "opnavm",
     "navy-inst",
     "alnav",
     "navadmin"
@@ -309,24 +311,6 @@
    "version": "2026.12.17",
    "documents": 65,
    "size_mb": 43.0
-  },
-  {
-   "id": "usmc-fpm",
-   "title": "Marine Corps Finance Policy Manual",
-   "kind": "issuances",
-   "families": [
-    "usmc-fpm"
-   ],
-   "source": {
-    "kind": "none",
-    "adapter": "",
-    "url": ""
-   },
-   "mirror": null,
-   "manifest": null,
-   "publish": false,
-   "default": false,
-   "note": "Volumes 1 to 4 print \"DoD Community Only\". Not published, and no manifest written, until the owner decides."
   }
  ],
  "other_catalogs": []
