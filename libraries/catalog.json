@@ -2,6 +2,7 @@
  "$comment": "The libraries a person can install, and where each comes from (the library packs plan). One entry per library. A manifest lists every document of a library with its checksum; `python -m gpka library manifest` writes it from the register after the release screen, and `python -m gpka library check` checks this file and the manifests. No document and no database is kept here. See docs/26-libraries.md.",
  "catalog_version": "2026.12.17",
  "publisher": "GPKA",
+ "releases": "https://github.com/Mike-A-Gannon/gpka-libraries",
  "pack_limit_mb": 500,
  "never": {
   "families": [
@@ -86,8 +87,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-dod-issuances-2026.12.17.zip",
+     "gpka-library-dod-issuances-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/dod-issuances/manifest.csv",
    "publish": true,
@@ -110,8 +114,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-dodfmr-2026.12.17.zip",
+     "gpka-library-dodfmr-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/dodfmr/manifest.csv",
    "publish": true,
@@ -137,8 +144,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-cjcs-2026.12.17.zip",
+     "gpka-library-cjcs-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/cjcs/manifest.csv",
    "publish": true,
@@ -167,8 +177,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-navy-2026.12.17.zip",
+     "gpka-library-navy-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/navy/manifest.csv",
    "publish": true,
@@ -195,8 +208,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-mco-1-2026.12.17.zip",
+     "gpka-library-mco-1-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/mco-1/manifest.csv",
    "publish": true,
@@ -223,8 +239,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-mco-2-2026.12.17.zip",
+     "gpka-library-mco-2-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/mco-2/manifest.csv",
    "publish": true,
@@ -250,8 +269,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-usmc-messages-2026.12.17.zip",
+     "gpka-library-usmc-messages-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/usmc-messages/manifest.csv",
    "publish": true,
@@ -276,8 +298,11 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "",
-    "assets": []
+    "tag": "packs-2026.12.17",
+    "assets": [
+     "gpka-library-marforeuraf-2026.12.17.zip",
+     "gpka-library-marforeuraf-2026.12.17.zip.sha256"
+    ]
    },
    "manifest": "libraries/marforeuraf/manifest.csv",
    "publish": true,
