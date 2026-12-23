@@ -159,13 +159,16 @@
   },
   {
    "id": "navy",
-   "title": "Department of the Navy instructions and manuals",
+   "title": "Department of the Navy instructions, manuals and notices",
    "kind": "issuances",
    "families": [
     "secnavinst",
     "secnavm",
+    "secnavnote",
     "opnavinst",
     "opnavm",
+    "opnavstaffinst",
+    "opnavnote",
     "navy-inst",
     "alnav",
     "navadmin"
@@ -177,18 +180,18 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "packs-2026.12.17",
+    "tag": "packs-2026.12.23",
     "assets": [
-     "gpka-library-navy-2026.12.17.zip",
-     "gpka-library-navy-2026.12.17.zip.sha256"
+     "gpka-library-navy-2026.12.23.zip",
+     "gpka-library-navy-2026.12.23.zip.sha256"
     ]
    },
    "manifest": "libraries/navy/manifest.csv",
    "publish": true,
    "default": true,
-   "version": "2026.12.17",
-   "documents": 122,
-   "size_mb": 34.2
+   "version": "2026.12.23",
+   "documents": 927,
+   "size_mb": 330.1
   },
   {
    "id": "mco-1",
