@@ -1,6 +1,6 @@
 {
  "$comment": "The libraries a person can install, and where each comes from (the library packs plan). One entry per library. A manifest lists every document of a library with its checksum; `python -m gpka library manifest` writes it from the register after the release screen, and `python -m gpka library check` checks this file and the manifests. No document and no database is kept here. See docs/26-libraries.md.",
- "catalog_version": "2026.12.23",
+ "catalog_version": "2026.12.24",
  "publisher": "GPKA",
  "releases": "https://github.com/Mike-A-Gannon/gpka-libraries",
  "pack_limit_mb": 500,
@@ -180,18 +180,18 @@
    },
    "mirror": {
     "kind": "github-release",
-    "tag": "packs-2026.12.23",
+    "tag": "packs-2026.12.24",
     "assets": [
-     "gpka-library-navy-2026.12.23.zip",
-     "gpka-library-navy-2026.12.23.zip.sha256"
+     "gpka-library-navy-2026.12.24.zip",
+     "gpka-library-navy-2026.12.24.zip.sha256"
     ]
    },
    "manifest": "libraries/navy/manifest.csv",
    "publish": true,
    "default": true,
-   "version": "2026.12.23",
-   "documents": 927,
-   "size_mb": 330.1
+   "version": "2026.12.24",
+   "documents": 1030,
+   "size_mb": 367.7
   },
   {
    "id": "mco-1",
